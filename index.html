@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Task Manager</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="auth-box">
+
+      <h2>Register</h2>
+
+      <input type="text" id="username" placeholder="Username" />
+
+      <input type="email" id="email" placeholder="Email" />
+
+      <input type="password" id="password" placeholder="Password" />
+
+      <button onclick="registerUser()">
+        Register
+      </button>
+
+      <hr />
+
+      <h2>Login</h2>
+
+      <input type="email" id="loginEmail" placeholder="Email" />
+
+      <input
+        type="password"
+        id="loginPassword"
+        placeholder="Password"
+      />
+
+      <button onclick="loginUser()">
+        Login
+      </button>
+
+    </div>
+
+    <div id="dashboard" class="hidden">
+
+      <h1>Task Dashboard</h1>
+
+      <button onclick="logout()" id="logout-btn">
+        Logout
+      </button>
+
+      <input type="text" id="title" placeholder="Task title" />
+
+      <textarea
+        id="description"
+        placeholder="Description"
+      ></textarea>
+
+      <select id="status">
+        <option>Pending</option>
+        <option>Completed</option>
+      </select>
+
+      <select id="priority">
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+
+      <button onclick="createTask()">
+        Add Task
+      </button>
+
+      <div id="tasks"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

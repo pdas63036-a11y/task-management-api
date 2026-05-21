@@ -1,0 +1,50 @@
+body {
+  font-family: Arial;
+  background: #667eea;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.auth-box,
+#dashboard {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#logout-btn {
+  background: #e74c3c;
+  float: right;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.task {
+  background: #f4f4f4;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
